@@ -13,9 +13,7 @@ Nesta wiki, você encontrará:
 
 * Contexto do Dataset: origem dos dados, descrição das variáveis;
 * Processo de Análise: etapas de limpeza, tratamento e exploração dos dados;
-* Visualizações: gráficos e representações visuais utilizadas para apoiar as análises;
-* Insights e Resultados: principais descobertas e interpretações obtidas;
-* Conclusões: síntese dos aprendizados e possíveis desdobramentos.
+* Insights e Resultados: principais descobertas e interpretações obtidas utilizando gráficos e representações visuais utilizadas para apoiar as análises;
 
 ## Tecnologias Utilizadas:
 * Python
