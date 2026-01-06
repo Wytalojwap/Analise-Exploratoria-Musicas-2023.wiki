@@ -3,6 +3,8 @@ O dataset utilizado apresentou um bom nível de organização e consistência in
 * Verificação e tratamento de dados faltantes e duplicados;
 * Tratamento de tipos de dados.
 
+![alt](https://github.com/Wytalojwap/An-lise-Explorat-ria-de-Dados-das-M-sicas-Mais-Tocadas-em-2024/blob/main/images_Wiki/2-dadosFaltantes.png)
+
 ## Exploração de dados:
 * Identificação de Outliers em relação ao número de streams:
 ![alt](https://github.com/Wytalojwap/An-lise-Explorat-ria-de-Dados-das-M-sicas-Mais-Tocadas-em-2024/blob/main/AnaliseExploratoria_Musicas2023/reports/figures/boxplot_streams.png)
