@@ -11,7 +11,7 @@ A análise foi desenvolvida no contexto acadêmico da disciplina de Ciência de 
 ## Estrutura da Wiki:
 Nesta wiki, você encontrará:
 
-* Contexto do Dataset: origem dos dados, descrição das variáveis e escopo da análise;
+* Contexto do Dataset: origem dos dados, descrição das variáveis;
 * Processo de Análise: etapas de limpeza, tratamento e exploração dos dados;
 * Visualizações: gráficos e representações visuais utilizadas para apoiar as análises;
 * Insights e Resultados: principais descobertas e interpretações obtidas;
