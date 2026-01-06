@@ -11,9 +11,9 @@ A análise foi desenvolvida no contexto acadêmico da disciplina de Ciência de 
 ## Estrutura da Wiki:
 Nesta wiki, você encontrará:
 
-* Contexto do Dataset: origem dos dados, descrição das variáveis;
-* Processo de Análise: etapas de limpeza, tratamento e exploração dos dados;
-* Insights e Resultados: principais descobertas e interpretações obtidas utilizando gráficos e representações visuais utilizadas para apoiar as análises;
+* [Contexto do DataSet:](https://github.com/Wytalojwap/Analise-Exploratoria-Musicas-2023/wiki/Contexto-do-DataSet) origem dos dados, descrição das variáveis;
+* [Processo de Análise:](https://github.com/Wytalojwap/Analise-Exploratoria-Musicas-2023/wiki/Processo-de-An%C3%A1lise) etapas de limpeza, tratamento e exploração dos dados;
+* [Insights e Resultados:](https://github.com/Wytalojwap/Analise-Exploratoria-Musicas-2023/wiki/Insights-e-Resultados) principais descobertas e interpretações obtidas utilizando gráficos e representações visuais utilizadas para apoiar as análises;
 
 ## Tecnologias Utilizadas:
 * Python
